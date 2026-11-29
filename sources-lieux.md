@@ -26,40 +26,41 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 - Agenda : https://www.mk2.com/evenements-en-avant/evenements-mk2-institut
 - Aussi : https://www.mk2.com/evenements/cycles-de-conferences
-- Astuce : la page d'un cycle liste ses séances par salle. La clé du lieu dépend de la salle (Odéon, Bibliothèque, Bastille, Gambetta, Quai de Loire, Nation). Les Lundis Philo sont à l'Odéon.
+- Astuce : les pages mk2.com se chargent en JavaScript et restent illisibles pour la veille ; la page « Aussi » (cycles de conférences) donne au moins la prochaine date de chaque cycle et sa salle (vérifié le 15 novembre 2026). La page d'un cycle liste ses séances par salle. La clé du lieu dépend de la salle (Odéon, Bibliothèque, Bastille, Gambetta, Quai de Loire, Nation). Les Lundis Philo sont à l'Odéon.
 
 ## Théâtre de la Concorde — `concorde`
 
 - Agenda : https://theatredelaconcorde.paris/programmation/scenes-ouvertes/
-- Billetterie : https://billetterie.theatredelaconcorde.paris/list/events
+- Billetterie : https://billetterie.theatredelaconcorde.paris/list/events (la meilleure source : heures et « Sold out » pour chaque rencontre)
 - Aussi : l'article paris.fr « la thématique de [mois] au Théâtre de la Concorde » (un par mois), par exemple https://www.paris.fr/evenements/la-confiance-la-thematique-de-novembre-au-theatre-de-la-concorde-126381
-- Astuce : la billetterie et les pages paris.fr de chaque rencontre donnent l'heure exacte.
+- Astuce : la billetterie et les pages paris.fr de chaque rencontre donnent l'heure exacte. Les séries (spectacles, chorale) y apparaissent sans horaire : la page paris.fr de l'événement donne les dates.
 
 ## Institut du monde arabe — `ima`
 
 - Agenda : https://www.imarabe.org/fr/agenda (à confirmer)
-- Billetterie : https://billetterie.imarabe.org/list/events
+- Billetterie : https://billetterie.imarabe.org/list/events (vérifié le 22 novembre 2026 : la meilleure source, avec le mot « Complet » par séance)
 - Astuce : cycle Falsafa (philosophie arabe), Jeudis de l'IMA.
 
 ## Académie du Climat — `climat`
 
 - Agenda : https://www.academieduclimat.paris/
 - Aussi : https://www.paris.fr/lieux/academie-du-climat-19860
+- Astuce : au 22 novembre 2026, l'Académie accueille des personnes en hébergement d'urgence et a réduit ses activités ; la page d'accueil ne montre que trois rendez-vous.
 
 ## Sciences Po — `scpo`
 
-- Agenda : https://www.sciencespo.fr/fr/evenements/ (à confirmer)
+- Agenda : https://www.sciencespo.fr/fr/evenements/ (la liste se charge en JavaScript, vide pour la veille au 15 novembre 2026 ; ouvrir directement les pages d'événements connues)
 
 ## La Bellevilloise — `belle`
 
-- Agenda : https://www.labellevilloise.com/ (à confirmer)
+- Agenda : https://www.labellevilloise.com/ (vérifié le 15 novembre 2026 ; heures et prix sur la page de chaque événement)
 - Aussi : https://www.paris.fr/evenements (chercher « Bellevilloise »)
 
 ## Collège de France — `cdf`
 
 - Agenda : https://www.college-de-france.fr/fr/agenda
 - Aussi : « Les grands rendez-vous de [mois] » sur https://www.college-de-france.fr/fr/actualites
-- Astuce : c'est gratuit et sans inscription, il faut venir 30 minutes avant. Ne garder que les grands événements et colloques grand public, pas les cours spécialisés.
+- Astuce : c'est gratuit et sans inscription, il faut venir 30 minutes avant. Ne garder que les grands événements et colloques grand public, pas les cours spécialisés. L'agenda est paginé : ouvrir aussi https://www.college-de-france.fr/fr/agenda?page=1 (et suivantes) pour les semaines d'après. Les « dialogues » du cours de Claire Denis (lundis 15h) invitent des personnalités.
 
 ## BnF – Le Collège à la Bibliothèque — `bnf`
 
@@ -71,19 +72,19 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ## ENS Ulm — `ens`
 
-- Agenda : https://www.ens.psl.eu/agenda
+- Agenda : https://www.ens.psl.eu/agenda (vérifié le 29 novembre 2026 ; la page de chaque événement donne la salle et le lien Eventbrite ; garder les EntretiENS et les tables rondes ouvertes à tous)
 
 ## Gaîté Lyrique — `gaite`
 
-- Agenda : https://www.gaite-lyrique.net/agenda
+- Agenda : https://www.gaite-lyrique.net/agenda (vérifié le 22 novembre 2026 ; paginé, voir aussi https://www.gaite-lyrique.net/agenda/?page=2 ; heures et intervenants sur la page de chaque rencontre)
 
 ## IRIS – Pascal Boniface — `iris`
 
-- Agenda : https://www.iris-france.org/evenements/
+- Agenda : https://www.iris-france.org/evenements/ (au 29 novembre 2026, seulement des visioconférences réservées aux adhérents : rien à retenir)
 
 ## Philosophie Magazine — `philomag`
 
-- Agenda : https://www.philomag.com/ (rubrique événements, à confirmer)
+- Agenda : https://www.philomag.com/ (rubrique événements ; site bloqué pour la lecture automatique au 15 novembre 2026, passer par une recherche web)
 
 ## Maison de la Poésie — `poesie`
 
@@ -97,10 +98,27 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 - Agenda : https://legrandcontinent.eu/fr/evenements/debats
 - Aussi : https://www.billetweb.fr/ (chercher « Grand Continent »)
+- Astuce : la page des débats se lit bien (vérifié le 29 novembre 2026) ; elle mêle débats parisiens (souvent à l'ENS, 29 ou 45 rue d'Ulm) et étrangers (Aoste) : ne garder que Paris. Elle ne montre pas les cycles sur Billetweb : « Introduction à la géopolitique » (jeudis) et « Décoder la grande élection » de Jean-Yves Dormagen (lundis 19h30, du 14 décembre 2026 au 8 mars 2027, https://www.billetweb.fr/cycle-decoder-la-grande-election).
+
+## Maisons de la vie associative et citoyenne — type `asso`
+
+Événements associatifs et citoyens ouverts à tous : apéros citoyens, soirées inter-associatives, rencontres, débats et conférences d'associations, ateliers gratuits pour adultes. Ils vont dans `weekly-data.events` avec `"type":"asso"` (et des thèmes `th` si c'est un débat). Ne pas garder les permanences, les formations réservées aux associations ni les activités pour enfants.
+
+### MVAC du Quartier latin (5e et 6e) — `mvac5`
+
+- Agenda : https://www.paris.fr/lieux/maison-de-la-vie-associative-et-citoyenne-du-quartier-latin-5e-et-6e-arrondissements-3320 (à confirmer)
+- Aussi : https://mairie05.paris.fr/pages/maison-des-associations-10928 ; https://union-rationaliste.org/agenda/ (Rencontres Sciences et culture, en général un jeudi à 19h, gratuit sur inscription HelloAsso) ; page Facebook maisonasso0506
+- Astuce : soirées inter-associatives deux fois par an (juin et décembre). Fermée pendant les vacances de Noël (du 21 décembre au 2 janvier en 2025-2026).
+
+### MVAC du 11e — `mvac11`
+
+- Agenda : https://www.paris.fr/evenements (chercher « Maison de la Vie Associative et Citoyenne du 11e ») (à confirmer)
+- Aussi : https://www.jds.fr/paris/administration-et-mairie/maison-de-la-vie-associative-et-citoyenne-du-11e-arrondissement-25253_L ; unidivers.fr
+- Astuce : apéro citoyen chaque premier jeudi du mois, 19h-21h, gratuit (https://www.paris.fr/evenements/apero-citoyen-103173). Fermée du 19 décembre 2026 au 4 janvier 2027.
 
 ## Maison Heinrich Heine — `heine`
 
-- Agenda : https://www.maison-heinrich-heine.org/ (à confirmer)
+- Agenda : https://www.maison-heinrich-heine.org/ (vérifié le 15 novembre 2026 ; heure et intervenants sur la page de chaque événement)
 
 ## Maison de la Chimie — `chimie`
 
@@ -116,21 +134,21 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ## Librairie de Paris — `libparis`
 
-- Agenda : https://www.librairie-de-paris.fr/ (le site bloque parfois la lecture)
-- Aussi : https://www.parislibrairies.fr/agenda.php (filtrer sur Librairie de Paris)
+- Agenda : https://www.librairie-de-paris.fr/ (le site bloque la lecture ; injoignable le 15 novembre 2026)
+- Aussi : https://www.parislibrairies.fr/agenda.php (filtrer sur Librairie de Paris ; injoignable aussi le 15 novembre 2026, passer par une recherche web)
 
 ## Presse
 
 ### Le Monde — `lemonde` (35 € maximum)
 
-- Agenda : https://ateliers.lemonde.fr/
+- Agenda : https://ateliers.lemonde.fr/ (bloqué pour la lecture automatique au 15 novembre 2026 : passer par une recherche web, unidivers ou paris.fr)
 - Aussi : chercher « Le Monde Festival » et « soirée Le Monde » avec le mois.
 - Festivals du groupe : le Festival du Monde (septembre), et les festivals de M, le magazine du Monde, sur des sous-domaines dédiés (par exemple https://festival15ansdem.lemonde.fr/, site qui bloque la lecture automatique ; passer par Time Out ou paris.fr). Chercher aussi « festival M le magazine du Monde » et « Le Monde au Grand Rex ».
 
 ### Libération — `libe`
 
 - Agenda : https://www.liberation.fr/evenements/ (à confirmer)
-- Aussi : « Université Libé » sur https://www.pantheonsorbonne.fr/
+- Aussi : « Université Libé » sur https://www.pantheonsorbonne.fr/ (page injoignable le 15 novembre 2026)
 
 ### Courrier international — `courrier`
 
@@ -143,6 +161,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 ### Télérama — `telerama`
 
 - Agenda : https://www.telerama.fr/ (rubrique « Télérama Dialogues »)
+- Aussi : l'agora du Théâtre de la Ville, en partenariat avec Télérama : chercher « Théâtre de la Ville agora Télérama » sur paris.fr/evenements.
 
 ## Lieux des suggestions acceptées
 
@@ -154,12 +173,13 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 ### Collège des Bernardins — `s-bernardins`
 
 - Agenda : https://www.collegedesbernardins.fr/agenda
-- Astuce : garder les grandes soirées-débats (souvent 19h30), pas les cours de théologie.
+- Astuce : garder les grandes soirées-débats (19h30–21h, 12 € · réduit 6 € · soutien 25 €), pas les cours de théologie ni les pauses déjeuner. La page d'un événement affiche à la fois « Complet », « Annulé » et « Dernières places » : ces étiquettes ne veulent rien dire, l'état des places reste donc inconnu.
 
 ### Mémorial de la Shoah — `s-memorial`
 
 - Agenda : https://www.memorialdelashoah.org/ (« programme » de la période en cours)
 - Aussi : https://www.paris.fr/evenements (chercher « Mémorial de la Shoah »). Les pages paris.fr donnent l'heure et le prix.
+- Billetterie : https://billetterie.memorialdelashoah.org/fr/evenements/rencontres (vérifié le 29 novembre 2026 : date, heure et prix de chaque rencontre ; écarter celles de Drancy, hors Paris)
 
 ### Théâtre de la Porte Saint-Martin — `s-portestmartin`
 
@@ -168,12 +188,13 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ### Le Lucernaire — `s-lucernaire`
 
-- Agenda : https://www.lucernaire.fr/
+- Agenda : https://www.lucernaire.fr/ (la page d'accueil ne montre que théâtre et cinéma ; les rencontres sont sur https://www.lucernaire.fr/event/)
 - Aussi : https://www.paris.fr/evenements (chercher « Grand entretien Lucernaire »)
+- Astuce : il y a aussi l'Impro-Philo de Laurence Devillairs, un mardi par mois à 19h30 (https://www.lucernaire.fr/theatre/impro-philo/).
 
 ### Les Plateaux Sauvages — `s-plateaux`
 
-- Agenda : https://www.lesplateauxsauvages.fr/ (à confirmer)
+- Agenda : https://www.lesplateauxsauvages.fr/ (vérifié le 15 novembre 2026 ; programmation complète sur https://lesplateauxsauvages.fr/26-27-programmation/)
 
 ### Le Carreau du Temple — `s-carreau`
 
@@ -183,7 +204,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ### La Maison des Canaux — `s-canaux`
 
-- Agenda : https://lamaisondescanaux.fr/ (à confirmer)
+- Agenda : https://lamaisondescanaux.fr/ (le site interdit la lecture automatique, constaté le 15 novembre 2026)
 - Aussi : https://www.sortiraparis.com/en/lieux/82888-house-of-canals
 
 ## Festivals — type `fest`
@@ -195,7 +216,29 @@ Un festival se traite comme un lieu : on ne l'ajoute jamais directement à l'age
 - Ville de Paris, « Les petits bonheurs parisiens de [mois] » : https://www.paris.fr/pages/les-petits-bonheurs-parisiens-de-novembre-25228
 - Sortiraparis, « Que faire en [mois] à Paris » et le guide du week-end
 - Time Out Paris, actualités : https://www.timeout.fr/paris/actualites
+- Nuits de la lecture (janvier) : https://www.paris.fr/evenements/nuits-de-la-lecture-2027-le-programme-complet-127054
+- Livres Hebdo, « Festivals littéraires : les incontournables de [mois] » (se lit bien, vérifié le 29 novembre 2026)
 - Astuce : garder les festivals d'idées, de littérature, de cinéma avec débats et de journalisme. Les festivals de musique seule vont dans « Concerts », un type désactivé.
+
+### Festival StreetPress — `s-streetpress`
+
+- Agenda : https://www.gaite-lyrique.net/agenda/2026/festival-streetpress/ (programme et horaires par salle)
+
+### Rencontres Internationales Paris/Berlin — `s-ripb`
+
+- Agenda : https://www.paris.fr/evenements/les-rencontres-internationales-paris-berlin-2026-126378
+
+### Festival des 15 ans de M — `s-m15` · Paris en toutes lettres — `s-toutesl`
+
+- Festivals annuels (novembre), terminés pour 2026 : rien à chercher avant l'automne 2027.
+
+## Lieux des événements exceptionnels — `gpalais` `defense` `tuileries` `champs` `notredame` `orsay40` `ldh` `parisfr`
+
+- Grand Palais : https://www.grandpalais.fr/ ; patinoire d'hiver : https://legrandpalaisdeglace.fr/billetterie/
+- Marchés de Noël : guide Sortiraparis des marchés de Noël de l'année.
+- Musée d'Orsay : https://www.musee-orsay.fr/fr/programme/agenda
+- `parisfr` : sélections de https://www.paris.fr/quefaire/week-end
+- Astuce : pour les grands rendez-vous du mois, le guide Sortiraparis « What to do in Paris in [month] » se lit bien (vérifié le 22 novembre 2026) ; 75.agendaculturel.fr/festival/ et la page « petits bonheurs parisiens » de paris.fr étaient injoignables ce jour-là.
 
 ## Quand un lieu est ajouté
 
