@@ -1,3 +1,4 @@
+
 # Où trouver les événements de chaque lieu
 
 Ce fichier sert à la veille hebdomadaire de Sorties Paris. Chaque lieu a sa clé (entre accents graves), qu'on utilise dans le champ `v` des événements. Pour une suggestion acceptée, la clé est `s-` suivi de son identifiant.
@@ -37,15 +38,15 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ## Institut du monde arabe — `ima`
 
-- Agenda : https://www.imarabe.org/fr/agenda (à confirmer)
+- Agenda : https://www.imarabe.org/fr/agenda (vérifié le 24 décembre 2026)
 - Billetterie : https://billetterie.imarabe.org/list/events (vérifié le 22 novembre 2026 : la meilleure source, avec le mot « Complet » par séance)
-- Astuce : cycle Falsafa (philosophie arabe), Jeudis de l'IMA.
+- Astuce : cycle Falsafa (philosophie arabe), Jeudis de l'IMA. Les conférences « Histoires d'art » ont lieu au Grand Palais, pas à l'IMA. L'IMA Comedy Club (fin janvier) se propose comme festival.
 
 ## Académie du Climat — `climat`
 
 - Agenda : https://www.academieduclimat.paris/
 - Aussi : https://www.paris.fr/lieux/academie-du-climat-19860
-- Astuce : au 22 novembre 2026, l'Académie accueille des personnes en hébergement d'urgence et a réduit ses activités ; la page d'accueil ne montre que trois rendez-vous.
+- Astuce : au 22 novembre 2026, l'Académie accueille des personnes en hébergement d'urgence et a réduit ses activités ; la page d'accueil ne montre que trois rendez-vous. Fermée du 25 décembre 2026 au 4 janvier 2027.
 
 ## Sciences Po — `scpo`
 
@@ -65,6 +66,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 ## BnF – Le Collège à la Bibliothèque — `bnf`
 
 - Agenda : https://www.bnf.fr/fr/agenda
+- Aussi : https://www.bnf.fr/fr/agenda?quoi%5B0%5D=2585 (conférences seulement, vérifié le 24 décembre 2026)
 
 ## Maison de l'Amérique latine — `mal`
 
@@ -76,11 +78,12 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ## Gaîté Lyrique — `gaite`
 
-- Agenda : https://www.gaite-lyrique.net/agenda (vérifié le 22 novembre 2026 ; paginé, voir aussi https://www.gaite-lyrique.net/agenda/?page=2 ; heures et intervenants sur la page de chaque rencontre)
+- Agenda : https://www.gaite-lyrique.net/agenda (vérifié le 22 novembre 2026 ; heures et intervenants sur la page de chaque rencontre)
+- Aussi : pages par mois, qui se lisent mieux que la pagination : https://www.gaite-lyrique.net/agenda/2027/01/ , https://www.gaite-lyrique.net/agenda/2027/02/ (vérifié le 24 décembre 2026)
 
 ## IRIS – Pascal Boniface — `iris`
 
-- Agenda : https://www.iris-france.org/evenements/ (au 29 novembre 2026, seulement des visioconférences réservées aux adhérents : rien à retenir)
+- Agenda : https://www.iris-france.org/evenements/ (vérifié le 24 décembre 2026 : de nouveau des débats ouverts au public sur place, 2 bis rue Mercœur, gratuits sur inscription ; écarter les visioconférences réservées aux adhérents)
 
 ## Philosophie Magazine — `philomag`
 
@@ -89,6 +92,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 ## Maison de la Poésie — `poesie`
 
 - Agenda : https://www.maisondelapoesieparis.com/
+- Aussi : programme par mois, https://maisondelapoesieparis.com/programme/?mois=202701 (remplacer AAAAMM ; vérifié le 24 décembre 2026). Rencontres en général à 10 € (adhérents 5 €).
 
 ## Institut d'études avancées — `iea`
 
@@ -98,7 +102,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 - Agenda : https://legrandcontinent.eu/fr/evenements/debats
 - Aussi : https://www.billetweb.fr/ (chercher « Grand Continent »)
-- Astuce : la page des débats se lit bien (vérifié le 29 novembre 2026) ; elle mêle débats parisiens (souvent à l'ENS, 29 ou 45 rue d'Ulm) et étrangers (Aoste) : ne garder que Paris. Elle ne montre pas les cycles sur Billetweb : « Introduction à la géopolitique » (jeudis) et « Décoder la grande élection » de Jean-Yves Dormagen (lundis 19h30, du 14 décembre 2026 au 8 mars 2027, https://www.billetweb.fr/cycle-decoder-la-grande-election).
+- Astuce : la page des débats se lit bien (vérifié le 29 novembre 2026) ; elle mêle débats parisiens (souvent à l'ENS, 29 ou 45 rue d'Ulm) et étrangers (Aoste) : ne garder que Paris. Elle ne montre pas les cycles sur Billetweb : « Introduction à la géopolitique » (jeudis) et « Décoder la grande élection » de Jean-Yves Dormagen (lundis 19h30-21h à l'Institut Curie, 12 rue Lhomond, du 11 janvier au 8 mars 2027, https://www.billetweb.fr/cycle-decoder-la-grande-election). « Introduction à la géopolitique » s'est terminé le 17 décembre 2026.
 
 ## Maisons de la vie associative et citoyenne — type `asso`
 
@@ -106,13 +110,13 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ### MVAC du Quartier latin (5e et 6e) — `mvac5`
 
-- Agenda : https://www.paris.fr/lieux/maison-de-la-vie-associative-et-citoyenne-du-quartier-latin-5e-et-6e-arrondissements-3320 (à confirmer)
+- Agenda : https://www.paris.fr/lieux/maison-de-la-vie-associative-et-citoyenne-du-quartier-latin-5e-et-6e-arrondissements-3320 (vérifié le 24 décembre 2026 : horaires et fermetures seulement, aucun événement ; l'agenda de l'Union rationaliste est la meilleure source)
 - Aussi : https://mairie05.paris.fr/pages/maison-des-associations-10928 ; https://union-rationaliste.org/agenda/ (Rencontres Sciences et culture, en général un jeudi à 19h, gratuit sur inscription HelloAsso) ; page Facebook maisonasso0506
 - Astuce : soirées inter-associatives deux fois par an (juin et décembre). Fermée pendant les vacances de Noël (du 21 décembre au 2 janvier en 2025-2026).
 
 ### MVAC du 11e — `mvac11`
 
-- Agenda : https://www.paris.fr/evenements (chercher « Maison de la Vie Associative et Citoyenne du 11e ») (à confirmer)
+- Agenda : https://www.paris.fr/lieux/maison-de-la-vie-associative-et-citoyenne-du-11e-arrondissement-3279 (vérifié le 24 décembre 2026 ; la recherche sur paris.fr/evenements donne peu de résultats)
 - Aussi : https://www.jds.fr/paris/administration-et-mairie/maison-de-la-vie-associative-et-citoyenne-du-11e-arrondissement-25253_L ; unidivers.fr
 - Astuce : apéro citoyen chaque premier jeudi du mois, 19h-21h, gratuit (https://www.paris.fr/evenements/apero-citoyen-103173). Fermée du 19 décembre 2026 au 4 janvier 2027.
 
@@ -147,7 +151,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ### Libération — `libe`
 
-- Agenda : https://www.liberation.fr/evenements/ (à confirmer)
+- Agenda : https://www.liberation.fr/evenements/ (bloqué pour la lecture automatique au 24 décembre 2026 : passer par une recherche web)
 - Aussi : « Université Libé » sur https://www.pantheonsorbonne.fr/ (page injoignable le 15 novembre 2026)
 
 ### Courrier international — `courrier`
@@ -156,7 +160,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ### Le 1 hebdo – Les Lundis du 1 — `le1`
 
-- Agenda : https://le1hebdo.fr/
+- Agenda : https://le1hebdo.fr/ (redirige vers le1.com ; au 24 décembre 2026, les Lundis du 1 sont devenus un podcast, sans événement public)
 
 ### Télérama — `telerama`
 
@@ -167,7 +171,7 @@ Mention « (à confirmer) » : la page n'a pas encore été vérifiée. La veill
 
 ### Fondation Jean-Jaurès — `s-jaures`
 
-- Agenda : https://www.jean-jaures.org/evenements
+- Agenda : https://www.jean-jaures.org/accueil/evenements/ (vérifié le 24 décembre 2026 ; l'ancienne adresse /evenements renvoie une erreur)
 - Astuce : l'heure n'est donnée que sur la page de chaque événement (souvent 18h30–20h30).
 
 ### Collège des Bernardins — `s-bernardins`
@@ -218,7 +222,8 @@ Un festival se traite comme un lieu : on ne l'ajoute jamais directement à l'age
 - Time Out Paris, actualités : https://www.timeout.fr/paris/actualites
 - Nuits de la lecture (janvier) : https://www.paris.fr/evenements/nuits-de-la-lecture-2027-le-programme-complet-127054
 - Livres Hebdo, « Festivals littéraires : les incontournables de [mois] » (se lit bien, vérifié le 29 novembre 2026)
-- Astuce : garder les festivals d'idées, de littérature, de cinéma avec débats et de journalisme. Les festivals de musique seule vont dans « Concerts », un type désactivé.
+- Astuce : proposer TOUS les festivals parisiens à plusieurs événements, même si le thème n'est pas a priori dans ses goûts (par exemple VIEUX, le Festival : conférences, débats, food, cinéma, concerts, sport). Idées, littérature, cinéma, danse, cirque, food, salons grand public, fêtes de quartier. Les festivals de musique ont aussi leur place, sauf les énormes festivals de l'été (Lollapalooza, Solidays, Rock en Seine, We Love Green, Fête de l'Humanité…). Exclus aussi : les festivals réservés aux enfants et les marchés professionnels.
+- Programme de l'année : https://parisjetaime.com/sortie-paris/135451/treteaux-nomades (calendrier des fêtes et festivals de Paris) et https://75.agendaculturel.fr/festival/ (festivals mois par mois, se lit bien).
 
 ### Festival StreetPress — `s-streetpress`
 
@@ -232,11 +237,28 @@ Un festival se traite comme un lieu : on ne l'ajoute jamais directement à l'age
 
 - Festivals annuels (novembre), terminés pour 2026 : rien à chercher avant l'automne 2027.
 
+### Festivals acceptés en décembre 2026
+
+- Nuits de la lecture — `s-nuitslecture` : https://www.paris.fr/evenements/nuits-de-la-lecture-2027-le-programme-complet-127054
+- VIEUX, le Festival — `s-vieux` : https://www.vieuxlefestival.fr/
+- De bouche à oreille (Centquatre) — `s-bouchoreille` : https://75.agendaculturel.fr/festival/
+- Bastet Festival — `s-bastet` : https://75.agendaculturel.fr/festival/
+- CinéBaltique — `s-cinebaltique` : https://75.agendaculturel.fr/festival/cinebaltique-festival-des-cinemas-estonien-letton-et-lituanien.html
+- Amnesty Film Festival — `s-amnestyff` : https://www.paris.fr/evenements/amnesty-film-festival-2027-17eme-edition-129726
+- Festival Allers-Retours (musée Guimet) — `s-allersretours` : https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/356409-allers-retours-festival-2027-sinophone-cinema-returns-to-the-guimet-museum
+- Nouvel An chinois dans le 13e — `s-nouvelanchinois` : https://75.agendaculturel.fr/festival/nouvel-an-chinois-a-paris.html
+- BiblioMania le Salon — `s-bibliomania` : https://75.agendaculturel.fr/festival/
+- Festival Effractions (Gaîté Lyrique) — `s-effractions` : https://www.gaite-lyrique.net/agenda/festival/
+- Festival du film d'aventure de Paris — `s-aventure` : https://www.terdav.com/festival (au 24 décembre 2026, dates 2027 pas encore publiées)
+- Hyper Weekend Festival (Maison de la Radio) — `s-hyperweekend` : https://hyperweekendfestival.fr/ (22-24 janvier 2027 ; concerts à l'Auditorium à 20h et 22h30, au Studio 104 dès 17h)
+- Festival Sons d'hiver — `s-sonsdhiver` : https://www.sonsdhiver.org/ (seul lieu parisien : Théâtre de la Cité internationale, 14e)
+- Astuce : les événements de ces festivals sont dans `weekly-data.sugs` ; on les corrige à leur place.
+
 ## Lieux des événements exceptionnels — `gpalais` `defense` `tuileries` `champs` `notredame` `orsay40` `ldh` `parisfr`
 
 - Grand Palais : https://www.grandpalais.fr/ ; patinoire d'hiver : https://legrandpalaisdeglace.fr/billetterie/
 - Marchés de Noël : guide Sortiraparis des marchés de Noël de l'année.
-- Musée d'Orsay : https://www.musee-orsay.fr/fr/programme/agenda
+- Musée d'Orsay : https://www.musee-orsay.fr/fr/programme/agenda (lecture automatique interdite au 24 décembre 2026 ; passer par paris.fr/evenements. Les 40 ans d'Orsay sont terminés.)
 - `parisfr` : sélections de https://www.paris.fr/quefaire/week-end
 - Astuce : pour les grands rendez-vous du mois, le guide Sortiraparis « What to do in Paris in [month] » se lit bien (vérifié le 22 novembre 2026) ; 75.agendaculturel.fr/festival/ et la page « petits bonheurs parisiens » de paris.fr étaient injoignables ce jour-là.
 
